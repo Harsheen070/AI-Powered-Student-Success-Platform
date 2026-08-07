@@ -1,0 +1,6 @@
+{
+  "name": "AI-Powered Student Success Platform",
+  "description": "An all-in-one AI student co-pilot integrating early risk detection, adaptive learning, emotion-aware wellness, job-skill mapping, and peer mentorship.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
